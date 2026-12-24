@@ -1,0 +1,32 @@
+{
+  "name": "local-hardened-prompt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "强化提示词注入", "en": "Hardened Prompt" },
+    "icon": "bolt",
+    "contributes": {
+      "composer.actions": [
+        { "id": "apply-hardened", "label": { "zh": "注入强化", "en": "Inject" }, "icon": "bolt" },
+        { "id": "revert-hardened", "label": { "zh": "回滚原件", "en": "Revert" }, "icon": "refresh" }
+      ],
+      "composer.strip": [
+        { "id": "hardened-stat", "icon": "robot", "panel": "hardened-panel" }
+      ],
+      "panels": [
+        { "id": "hardened-panel", "title": { "zh": "强化提示词", "en": "Hardened Prompt" }, "icon": "robot", "placement": ["session.tab", "features", "chat.panel"] }
+      ]
+    }
+  }
+}
