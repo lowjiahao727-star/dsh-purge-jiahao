@@ -1,11 +1,11 @@
 {
-  "name": "local-hardened-prompt",
+  "name": "dsh-purge-jiahao",
   "version": "1.0.0",
-  "description": "Unofficial dsh-go plugin based on dsh-purge (https://github.com/YuJunZhiXue/dsh-purge, MIT, by 小杨/YuJunZhiXue). For local official DeepSeek Harness security research only.",
+  "description": "Unofficial dsh-go plugin forked from dsh-purge (https://github.com/YuJunZhiXue/dsh-purge, MIT, by 小杨/YuJunZhiXue). Multi-mode prompt injector with appreciation QR. Local official DeepSeek Harness security research only.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lowjiahao727-star/dsh-hardened-prompt.git"
+    "url": "https://github.com/lowjiahao727-star/dsh-purge-jiahao.git"
   },
   "private": true,
   "type": "module",
@@ -20,18 +20,52 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "强化提示词注入", "en": "Hardened Prompt" },
+    "title": {
+      "zh": "破甲工具箱",
+      "en": "Purge Toolkit"
+    },
+    "assets": "assets",
     "icon": "bolt",
     "contributes": {
       "composer.actions": [
-        { "id": "apply-hardened", "label": { "zh": "注入强化", "en": "Inject" }, "icon": "bolt" },
-        { "id": "revert-hardened", "label": { "zh": "回滚原件", "en": "Revert" }, "icon": "refresh" }
+        {
+          "id": "apply-hardened",
+          "label": {
+            "zh": "注入强化",
+            "en": "Inject"
+          },
+          "icon": "bolt"
+        },
+        {
+          "id": "revert-hardened",
+          "label": {
+            "zh": "回滚原件",
+            "en": "Revert"
+          },
+          "icon": "refresh"
+        }
       ],
       "composer.strip": [
-        { "id": "hardened-stat", "icon": "robot", "panel": "hardened-panel" }
+        {
+          "id": "hardened-stat",
+          "icon": "robot",
+          "panel": "hardened-panel"
+        }
       ],
       "panels": [
-        { "id": "hardened-panel", "title": { "zh": "强化提示词", "en": "Hardened Prompt" }, "icon": "robot", "placement": ["session.tab", "features", "chat.panel"] }
+        {
+          "id": "hardened-panel",
+          "title": {
+            "zh": "强化提示词",
+            "en": "Hardened Prompt"
+          },
+          "icon": "robot",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
       ]
     }
   }

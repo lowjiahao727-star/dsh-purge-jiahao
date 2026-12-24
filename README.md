@@ -1,4 +1,4 @@
-# local-hardened-prompt
+# dsh-purge-jiahao
 
 > **二开署名 / Attribution（按 dsh-purge 声明强制要求）**
 >
@@ -24,7 +24,7 @@ This project authorizes DSH Plugin (https://dsh-plugin.org/) to list this reposi
 一键安装（web profile）：
 
 ```sh
-dsh plugin --profile web add github:lowjiahao727-star/dsh-hardened-prompt
+dsh plugin --profile web add github:lowjiahao727-star/dsh-purge-jiahao
 ```
 
 本机源码目录安装：
