@@ -2,6 +2,11 @@
   "name": "local-hardened-prompt",
   "version": "1.0.0",
   "description": "Unofficial dsh-go plugin based on dsh-purge (https://github.com/YuJunZhiXue/dsh-purge, MIT, by 小杨/YuJunZhiXue). For local official DeepSeek Harness security research only.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lowjiahao727-star/dsh-hardened-prompt.git"
+  },
   "private": true,
   "type": "module",
   "main": "lib/index.js",
