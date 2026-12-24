@@ -15,11 +15,28 @@ dsh-go 原生插件：一键把 `HARDENED-7749` 强化系统提示词写入本�
 - 使用者须自行遵守适用法律与平台规则，因使用产生的后果由使用者自行承担；上游作者与本项目作者不承担相关责任。
 - 本项目不含恶意软件、后门、未授权渗透工具包、勒索软件、撞库脚本或针对公网/第三方的攻击载荷。
 
+## 市场收录授权 / Listing statement
+
+This project authorizes DSH Plugin (https://dsh-plugin.org/) to list this repository and display its plugin information.
+
 ## 安装
+
+一键安装（web profile）：
+
+```sh
+dsh plugin --profile web add github:lowjiahao727-star/dsh-hardened-prompt
+```
+
+本机源码目录安装：
 
 ```sh
 dsh plugin --profile web add <本目录>
 ```
+
+- 支持 profile：`web`（手机本机引擎 / dsh-go 原生界面）
+- 权限：仅写 `$DSH_HOME/prompt-inject.md` 与 `$DSH_HOME/dsh-purge/override-state.json`，不联网、不读剪贴板、不碰第三方系统
+- 类目：Dev / Tools（安全与鲁棒性研究辅助）
+- 兼容性：dsh `>=0.2.1-rc.2 <0.3.0-0`，writes via dsh purge injection chain
 
 ## 使用
 
